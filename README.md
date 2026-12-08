@@ -1,4 +1,4 @@
-# APP VPN | 12月1日22.3M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点订阅节点地址  更新时间 2026-12-01 10:48:13
+# APP VPN | 12月8日20.2M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点订阅节点地址  更新时间 2026-12-08 10:44:03
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://appvpn.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://appvpn.github.io/uploads/2026/12/0-20261201.yaml
-- https://appvpn.github.io/uploads/2026/12/1-20261201.yaml
-- https://appvpn.github.io/uploads/2026/12/2-20261201.yaml
-- https://appvpn.github.io/uploads/2026/12/3-20261201.yaml
-- https://appvpn.github.io/uploads/2026/12/4-20261201.yaml
+- https://appvpn.github.io/uploads/2026/12/0-20261208.yaml
+- https://appvpn.github.io/uploads/2026/12/1-20261208.yaml
+- https://appvpn.github.io/uploads/2026/12/2-20261208.yaml
+- https://appvpn.github.io/uploads/2026/12/3-20261208.yaml
+- https://appvpn.github.io/uploads/2026/12/4-20261208.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://appvpn.github.io/uploads/2026/12/0-20261201.txt
-- https://appvpn.github.io/uploads/2026/12/1-20261201.txt
-- https://appvpn.github.io/uploads/2026/12/2-20261201.txt
-- https://appvpn.github.io/uploads/2026/12/3-20261201.txt
-- https://appvpn.github.io/uploads/2026/12/4-20261201.txt
+- https://appvpn.github.io/uploads/2026/12/0-20261208.txt
+- https://appvpn.github.io/uploads/2026/12/1-20261208.txt
+- https://appvpn.github.io/uploads/2026/12/2-20261208.txt
+- https://appvpn.github.io/uploads/2026/12/3-20261208.txt
+- https://appvpn.github.io/uploads/2026/12/4-20261208.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://appvpn.github.io/uploads/2026/12/20261201.json
+- https://appvpn.github.io/uploads/2026/12/20261208.json
 
 ## 更多Clash节点订阅 ：
 
